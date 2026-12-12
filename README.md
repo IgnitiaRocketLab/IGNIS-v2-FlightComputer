@@ -11,6 +11,12 @@
 
 ---
 
+## Which version should I use?
+
+Use this branch (`main`). It is v2.2, so start any new design from these schematics, libraries and firmware. The first v2 files are in [`Archive_v2/`](Archive_v2/) and under the `v2.0-final` tag, but only as history: they have the problems listed in [What changed in v2.2](#what-changed-in-v22).
+
+---
+
 ## What is this?
 
 IGNIS v2 is the second generation SRAD (Student Researched and Developed) flight computer
@@ -136,20 +142,16 @@ flowchart TD
 
 ```
 IGNIS-v2-FlightComputer/
-├── Schematics/
-│   ├── Main.SchDoc
-│   ├── Power.SchDoc
-│   ├── MCU.SchDoc
-│   ├── RF_LoRa.SchDoc
-│   ├── Sensors.SchDoc
-│   ├── GPS.SchDoc
-│   ├── Storage.SchDoc
-│   ├── Indicators.SchDoc
-│   └── Pyro.SchDoc
-├── PCB/
-│   └── IGNIS_v2.PcbDoc
-├── Libraries/
-└── Fabrication/
+├── PCB_Project_IGNIS-v2.2/     Altium project, open PCB_Project_IGNIS_v2_2.PrjPcb
+│   ├── *.SchDoc                Main, Power, RF_LoRa_&_GPS, Sensors, Storage, Pyros, Indicators
+│   ├── PCB1_IGNIS_v2_2.PcbDoc  4-layer board
+│   ├── Components/             symbols, footprints and 3D models
+│   ├── Images/                 logos
+│   └── Fabrication/            Gerbers, NC drill, stencil outlines and the fab zip
+├── Firmware/
+│   └── IGNIS_FC_Heavy_3/       v2.2 firmware, open the .ino in the Arduino IDE
+├── Archive_v2/                 original v2 files, do not use for new designs
+└── docs/images/                photos used in this README
 ```
 
 ---

@@ -17,3 +17,7 @@ Project Outputs*/
 # Windows
 Thumbs.db
 desktop.ini
+
+# Altium netlists and temp files
+*.NET
+*.$$$
