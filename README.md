@@ -149,7 +149,9 @@ IGNIS-v2-FlightComputer/
 │   ├── Images/                 logos
 │   └── Fabrication/            Gerbers, NC drill, stencil outlines and the fab zip
 ├── Firmware/
-│   └── IGNIS_FC_Heavy_3/       v2.2 firmware, open the .ino in the Arduino IDE
+│   ├── FC_Ignis-v2.2/          current firmware 1.0.0, not tested on hardware yet
+│   ├── tests/                  simulated flights: node run_tests.js
+│   └── IGNIS_FC_Heavy_3/       previous firmware: drogue and main channels are reversed
 ├── Archive_v2/                 original v2 files, do not use for new designs
 └── docs/images/                photos used in this README
 ```
