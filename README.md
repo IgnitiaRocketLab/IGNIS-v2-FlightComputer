@@ -24,13 +24,13 @@ for Ignitia Rocket Lab's entry in the **Latin American Space Challenge 2026**, h
 
 It handles everything from liftoff to recovery — sensor fusion, apogee detection,
 pyrotechnic deployment, real-time LoRa telemetry, and full flight data logging.
-No commercial flight computer. No shortcuts.
+At LASC 2026 a commercial RRC3 altimeter flew alongside it as an independent backup.
 
 ---
 
 ## Flown at LASC 2026
 
-IGNIS v2.2 is the revision that flew. It was the primary flight computer at the Latin American Space Challenge 2026 in Brazil, where Ignitia Rocket Lab placed 9th of 25 in the Rocket Challenge (1 km).
+IGNIS v2.2 is the revision that flew. It was the primary flight computer at the Latin American Space Challenge 2026 in Brazil, where Ignitia Rocket Lab placed 9th of 45 scored entries in the Rocket Challenge (1 km).
 
 | Competition | Name | Location | Revision flown |
 |---|---|---|---|

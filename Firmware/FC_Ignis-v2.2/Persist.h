@@ -1,6 +1,6 @@
 // =============================================================================
 // IGNIS v2.2 Flight Computer: Persist.h
-// Flight record that survives a reset (the LASC failure: a reset in flight
+// Flight record that survives a reset (seen on a test flight: a reset in flight
 // started over, measured "ground" in the air and opened a new file).
 //
 // Two copies: RTC memory (instant) and NVS flash (survives a brownout that
